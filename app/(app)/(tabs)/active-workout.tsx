@@ -1,10 +1,10 @@
 import { Text } from "react-native";
-import { SafeAreaProvider } from "react-native-safe-area-context";
+import { SafeAreaView } from "react-native-safe-area-context";
 
 export default function ActiveWorkout() {
   return (
-    <SafeAreaProvider>
+    <SafeAreaView>
       <Text>ActiveWorkout</Text>
-    </SafeAreaProvider>
+    </SafeAreaView>
   );
 }
